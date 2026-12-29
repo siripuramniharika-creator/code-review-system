@@ -86,6 +86,9 @@ The backend handles user authentication, code review requests, AI model integrat
 
 Ollama runs the Qwen2.5-Coder model locally and processes the submitted source code to generate AI-based review feedback.
 
+<img width="1536" height="1024" alt="AI Code Review System Architecture" src="https://github.com/user-attachments/assets/34c5bd3f-a0fb-4551-825a-3856fa151ce1" />
+
+
 ### System Workflow
 
 1. The user accesses the application through the Angular frontend.
@@ -98,6 +101,9 @@ Ollama runs the Qwen2.5-Coder model locally and processes the submitted source c
 8. The AI model generates code review feedback and improvement suggestions.
 9. The backend processes the response and stores the review information in MySQL.
 10. The frontend displays the generated review results to the user.
+
+<img width="1241" height="1755" alt="system_workflow_page-0001" src="https://github.com/user-attachments/assets/e29af321-a0e8-488c-ac6e-e992e081158f" />
+
 
 ## AI Implementation
 
