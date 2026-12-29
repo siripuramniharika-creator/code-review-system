@@ -355,31 +355,28 @@ Displays the registration interface for new users.
 
 Provides the login interface for registered users.
 
-![User Login](screenshots/login.png)
+<img width="1903" height="840" alt="image" src="https://github.com/user-attachments/assets/43c0b46c-a102-40d4-a751-b88633a7efe0" />
 
 ### 3. Dashboard
 
 Displays the main application dashboard.
 
-![Dashboard](screenshots/dashboard.png)
+<img width="1890" height="858" alt="image" src="https://github.com/user-attachments/assets/fd5aeb59-e0a3-46e4-a17f-c3d11c29c42c" />
 
 ### 4. Code Submission
 
 Allows users to select a programming language and submit source code for analysis.
 
-![Code Submission](screenshots/code-submission.png)
+<img width="1888" height="717" alt="image" src="https://github.com/user-attachments/assets/e8730d00-9ee4-4b41-8a55-b4a81fac07ab" />
+
+<img width="1898" height="851" alt="image" src="https://github.com/user-attachments/assets/d7eba27f-9ebe-4afd-867b-5f21791493b0" />
 
 ### 5. AI Code Review Results
 
 Displays AI-generated code review feedback and improvement suggestions.
 
-![Code Review Results](screenshots/code-review-results.png)
+<img width="1893" height="715" alt="image" src="https://github.com/user-attachments/assets/c2efe8d0-bbe2-4c47-b2ff-a6b558f9a751" />
 
-### 6. Review History
-
-Displays previously submitted code reviews and their results.
-
-![Review History](screenshots/review-history.png)
 
 ## Author
 
@@ -391,8 +388,8 @@ GitHub: https://github.com/siripuramniharika-creator
 
 *AI Code Review Assistant – Making Code Reviews Smarter with Artificial Intelligence.*
 
-<img width="1903" height="840" alt="image" src="https://github.com/user-attachments/assets/43c0b46c-a102-40d4-a751-b88633a7efe0" />
-<img width="1890" height="858" alt="image" src="https://github.com/user-attachments/assets/fd5aeb59-e0a3-46e4-a17f-c3d11c29c42c" />
-<img width="1888" height="717" alt="image" src="https://github.com/user-attachments/assets/e8730d00-9ee4-4b41-8a55-b4a81fac07ab" />
-<img width="1898" height="851" alt="image" src="https://github.com/user-attachments/assets/d7eba27f-9ebe-4afd-867b-5f21791493b0" />
-<img width="1893" height="715" alt="image" src="https://github.com/user-attachments/assets/c2efe8d0-bbe2-4c47-b2ff-a6b558f9a751" />
+
+
+
+
+
